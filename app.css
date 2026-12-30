@@ -88,3 +88,29 @@
 .vault-reading .vault-mermaid { margin: 1em 0; display: flex; justify-content: center; overflow-x: auto; }
 .vault-reading .vault-mermaid svg { max-width: 100%; height: auto; }
 .vault-reading .vault-mermaid-error p { color: var(--destructive); font-size: 13px; }
+
+/* Syntax highlighting in fenced code blocks (rehype-highlight → hljs classes).
+   Token colours follow GitHub's light/dark palettes; the block background stays
+   theme-driven via `.vault-reading pre`. */
+.vault-reading .hljs-comment, .vault-reading .hljs-quote { color: #6a737d; font-style: italic; }
+.vault-reading .hljs-keyword, .vault-reading .hljs-selector-tag, .vault-reading .hljs-subst, .vault-reading .hljs-literal { color: #d73a49; }
+.vault-reading .hljs-string, .vault-reading .hljs-regexp, .vault-reading .hljs-addition { color: #032f62; }
+.vault-reading .hljs-number, .vault-reading .hljs-variable, .vault-reading .hljs-template-variable, .vault-reading .hljs-attr, .vault-reading .hljs-attribute, .vault-reading .hljs-selector-attr, .vault-reading .hljs-selector-class { color: #005cc5; }
+.vault-reading .hljs-title, .vault-reading .hljs-title.function_, .vault-reading .hljs-title.class_, .vault-reading .hljs-section { color: #6f42c1; }
+.vault-reading .hljs-built_in, .vault-reading .hljs-builtin-name, .vault-reading .hljs-type, .vault-reading .hljs-params { color: #e36209; }
+.vault-reading .hljs-tag, .vault-reading .hljs-name, .vault-reading .hljs-selector-id, .vault-reading .hljs-selector-pseudo { color: #22863a; }
+.vault-reading .hljs-meta, .vault-reading .hljs-doctag, .vault-reading .hljs-symbol, .vault-reading .hljs-bullet, .vault-reading .hljs-link { color: #6a737d; }
+.vault-reading .hljs-emphasis { font-style: italic; }
+.vault-reading .hljs-strong { font-weight: 600; }
+.vault-reading .hljs-deletion { color: #b31d28; background: #ffeef0; }
+.vault-reading .hljs-addition { background: #f0fff4; }
+
+.dark .vault-reading .hljs-comment, .dark .vault-reading .hljs-quote, .dark .vault-reading .hljs-meta, .dark .vault-reading .hljs-doctag, .dark .vault-reading .hljs-symbol, .dark .vault-reading .hljs-bullet, .dark .vault-reading .hljs-link { color: #8b949e; }
+.dark .vault-reading .hljs-keyword, .dark .vault-reading .hljs-selector-tag, .dark .vault-reading .hljs-subst, .dark .vault-reading .hljs-literal { color: #ff7b72; }
+.dark .vault-reading .hljs-string, .dark .vault-reading .hljs-regexp { color: #a5d6ff; }
+.dark .vault-reading .hljs-number, .dark .vault-reading .hljs-variable, .dark .vault-reading .hljs-template-variable, .dark .vault-reading .hljs-attr, .dark .vault-reading .hljs-attribute, .dark .vault-reading .hljs-selector-attr, .dark .vault-reading .hljs-selector-class { color: #79c0ff; }
+.dark .vault-reading .hljs-title, .dark .vault-reading .hljs-title.function_, .dark .vault-reading .hljs-title.class_, .dark .vault-reading .hljs-section { color: #d2a8ff; }
+.dark .vault-reading .hljs-built_in, .dark .vault-reading .hljs-builtin-name, .dark .vault-reading .hljs-type, .dark .vault-reading .hljs-params { color: #ffa657; }
+.dark .vault-reading .hljs-tag, .dark .vault-reading .hljs-name, .dark .vault-reading .hljs-selector-id, .dark .vault-reading .hljs-selector-pseudo { color: #7ee787; }
+.dark .vault-reading .hljs-deletion { color: #ffdcd7; background: #67060c; }
+.dark .vault-reading .hljs-addition { color: #aff5b4; background: #033a16; }

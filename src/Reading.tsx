@@ -3,6 +3,7 @@
 import { isValidElement, useEffect, useId, useRef, useState, type ReactElement, type ReactNode } from "react";
 import ReactMarkdown, { defaultUrlTransform } from "react-markdown";
 import remarkGfm from "remark-gfm";
+import rehypeHighlight from "rehype-highlight";
 import { noteTitle, parseLinkText, stripFrontmatter } from "./markdown";
 
 const IMAGE_EXT = /\.(png|jpe?g|gif|webp|svg|bmp|avif)$/i;
@@ -231,6 +232,7 @@ export function Reading(props: {
       {data ? <Properties data={data} /> : null}
       <ReactMarkdown
         remarkPlugins={[remarkGfm, remarkCallouts]}
+        rehypePlugins={[rehypeHighlight]}
         urlTransform={urlTransform}
         components={{
           h1: heading("h1"),
